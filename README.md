@@ -1,70 +1,139 @@
-# Getting Started with Create React App
+# 🏥 HealthEase – Hospital Management System (Frontend)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+HealthEase is a role-based Hospital Management System built using **React.js**.  
+It provides separate dashboards and functionalities for **Patients, Doctors, and Admin**, enabling smooth hospital operations management.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### 👤 Patient Module
+- View Hospitals
+- Check Doctor Availability
+- Book Appointments
+- Upload Medical Reports (PDF validation + progress bar)
+- AI Chatbot Interface
+- Professional Dashboard UI
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 👨‍⚕️ Doctor Module
+- View Today's Appointments
+- Mark Appointment as Completed
+- Manage Availability (Add/Remove Time Slots)
+- View & Manage Patient Cases
+- Update Medical Records (Notes + Prescription)
+- Interactive Dashboard
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 👩‍💼 Admin Module
+- Manage Doctors (Approve / Delete)
+- View All Appointments (Search + Filter)
+- Monitor Medical Cases (Open / Closed)
+- Hospital Profile Management (Editable Details + Logo Upload)
+- Admin Dashboard Overview
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Tech Stack
 
-### `npm run build`
+- ⚛️ React.js
+- 🔁 React Router DOM
+- 🎨 Custom CSS (No Bootstrap)
+- 💻 JavaScript (ES6+)
+- 🧠 State Management using React Hooks
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📁 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+src/
+│
+├── pages/
+│ ├── Home.js
+│ ├── Login.js
+│ ├── Register.js
+│ ├── PatientDashboard.js
+│ ├── DoctorDashboard.js
+│ ├── AdminDashboard.js
+│ ├── BookAppointment.js
+│ ├── UploadReport.js
+│ ├── Chatbot.js
+│ ├── ManageDoctors.js
+│ ├── AdminAppointments.js
+│ ├── AdminMedicalCases.js
+│ └── HospitalProfile.js
+│
+├── styles/
+│ └── main.css
+│
+└── App.js
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🔑 Role-Based Access
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The system includes three user roles:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Role     | Access |
+|----------|--------|
+| Patient  | Appointment booking, report upload, chatbot |
+| Doctor   | Manage availability, cases, records |
+| Admin    | Full system control & monitoring |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ▶️ Installation & Setup
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Clone the repository:
+git clone https://github.com/YOUR-USERNAME/HealthEase-Hospital-Management-System.git
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+2. Navigate to project folder:
+cd HealthEase-Hospital-Management-System
 
-### Code Splitting
+3. Install dependencies:
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. Start development server:
+npm start
 
-### Analyzing the Bundle Size
+App will run on:
+http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📸 UI Highlights
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Full-screen background layouts
+- Dark overlay design
+- Professional dashboards
+- Interactive modals
+- Status badges
+- Dynamic state updates
+- Modern SaaS-style interface
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 📌 Future Enhancements
 
-### Deployment
+- Backend Integration (Node.js / ASP.NET / Django)
+- Database (MongoDB / MySQL)
+- Authentication & JWT
+- Analytics Dashboard with Charts
+- Deployment (Vercel / Netlify)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 🎓 Academic Purpose
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project was developed to demonstrate:
+
+- Frontend architecture
+- Role-based routing
+- State management
+- UI/UX design principles
+- Real-world hospital workflow simulation
+
+---
+
+## 👩‍💻 Author
+
+**Sanya Shukla**  
+B.Tech – Final Year  
+Hospital Management System Project  
